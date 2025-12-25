@@ -1,0 +1,17 @@
+@font-face {
+  font-family: "Gotham";
+  src: url("../assets/Gotham-Medium.otf");
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Gotham", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  width: 100vw;
+  background: rgb(115, 115, 206);
+}
